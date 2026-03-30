@@ -2,3 +2,4 @@ Hello DevOps
 New feature added
 Login feature
 Main change
+Feature changed
